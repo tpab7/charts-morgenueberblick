@@ -1,0 +1,74 @@
+name: Offizielle Charts spiegeln
+
+on:
+  workflow_dispatch:
+  schedule:
+    # GitHub verwendet UTC; mehrere Abrufe decken 10 Uhr in CET und CEST ab.
+    - cron: '17,47 6-10 * * *'
+    # Zusaetzliche Aktualisierung am Freitagabend, wenn Wochencharts erscheinen.
+    - cron: '17 16,18,20 * * 5'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: charts-sync
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+
+      - name: Charts laden und validieren
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --fail --location --silent --show-error \
+            --retry 3 --connect-timeout 10 --max-time 60 \
+            -H 'Accept: application/json' \
+            'https://charts.leflurx.de/api/charts/latest' \
+            -o /tmp/charts-latest.json
+
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+
+          source = Path('/tmp/charts-latest.json')
+          data = json.loads(source.read_text(encoding='utf-8'))
+          if data.get('version') != 1 or not data.get('updated_at'):
+              raise ValueError('Unerwartetes Charts-JSON: version oder updated_at fehlt')
+          for kind in ('aktuell', 'historisch'):
+              group = data['charts'][kind]
+              if not group.get('chart_date') or not group.get('source_url', '').startswith(
+                  'https://www.offiziellecharts.de/charts/single/'
+              ):
+                  raise ValueError(f'{kind}: Charts-Datum oder Quellen-URL ungueltig')
+              top10 = group['top10']
+              if len(top10) != 10 or [row['rank'] for row in top10] != list(range(1, 11)):
+                  raise ValueError(f'{kind}: keine vollstaendige Top 10')
+              if any(not row.get('artist') or not row.get('title') for row in top10):
+                  raise ValueError(f'{kind}: Interpret oder Titel fehlt')
+
+          Path('charts-latest.json').write_text(
+              json.dumps(data, ensure_ascii=False, indent=2) + '\n',
+              encoding='utf-8',
+          )
+          print('Charts validiert:', data['updated_at'])
+          PY
+
+      - name: Datei nur bei Aenderung veroeffentlichen
+        shell: bash
+        run: |
+          set -euo pipefail
+          git add -- charts-latest.json
+          if git diff --cached --quiet; then
+            echo 'Keine Aenderung – kein Commit erforderlich.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Charts aktualisiert $(date -u +%F)"
+          git push
