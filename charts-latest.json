@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T10:47:41.766Z",
+  "updated_at": "2026-12-04T17:15:24.759Z",
   "charts": {
     "aktuell": {
-      "chart_date": "2026-11-27",
-      "source_url": "https://www.offiziellecharts.de/charts/single/for-date-1795734000000",
+      "chart_date": "2026-12-04",
+      "source_url": "https://www.offiziellecharts.de/charts/single/for-date-1796338800000",
       "top10": [
         {
           "rank": 1,
@@ -26,15 +26,6 @@
         },
         {
           "rank": 3,
-          "artist": "Justice feat. Tame Impala, SZA, King Gizzard & The Lizard Wizard",
-          "title": "Flower In A Hurricane",
-          "cover_url": "https://coverartarchive.org/release/1a37fb3d-abe6-4ebd-ac5f-0131cd6ed430/46454299580-250.jpg",
-          "cover_source": "MusicBrainz / Cover Art Archive",
-          "cover_page_url": "https://musicbrainz.org/release-group/ff346c66-de17-4a5e-b6df-100880ee0d35",
-          "cover_checked_on": "2026-12-04"
-        },
-        {
-          "rank": 4,
           "artist": "Shakin' Stevens",
           "title": "Merry Christmas Everyone",
           "cover_url": "https://coverartarchive.org/release/03d00ae9-af41-4177-abdf-d4e0dab879cc/13357124344-250.jpg",
@@ -43,37 +34,21 @@
           "cover_checked_on": "2026-12-04"
         },
         {
-          "rank": 5,
-          "artist": "Tate McRae",
-          "title": "Housewife",
-          "cover_url": "https://coverartarchive.org/release/ad73a26b-3456-423a-87c7-4fc7bd1e30f9/46458084137-250.jpg",
-          "cover_source": "MusicBrainz / Cover Art Archive",
-          "cover_page_url": "https://musicbrainz.org/release-group/862d4546-64c2-421e-93da-20ce30973e1c",
-          "cover_checked_on": "2026-12-04"
-        },
-        {
-          "rank": 6,
-          "artist": "Helene Fischer",
-          "title": "Was hast du mit mir gemacht",
-          "cover_url": null,
-          "cover_checked_on": "2026-12-04"
-        },
-        {
-          "rank": 7,
+          "rank": 4,
           "artist": "Brenda Lee",
           "title": "Rockin' Around The Christmas Tree",
           "cover_url": null,
           "cover_checked_on": "2026-12-04"
         },
         {
-          "rank": 8,
+          "rank": 5,
           "artist": "Sampagne",
           "title": "365",
           "cover_url": null,
           "cover_checked_on": "2026-12-04"
         },
         {
-          "rank": 9,
+          "rank": 6,
           "artist": "Sia",
           "title": "Snowman",
           "cover_url": "https://coverartarchive.org/release/75a5faf8-d471-47de-8923-6b6d336a3bdb/18281286421-250.jpg",
@@ -82,17 +57,33 @@
           "cover_checked_on": "2026-12-04"
         },
         {
+          "rank": 7,
+          "artist": "José Feliciano",
+          "title": "Feliz Navidad",
+          "cover_url": null
+        },
+        {
+          "rank": 8,
+          "artist": "Ariana Grande",
+          "title": "Santa Tell Me",
+          "cover_url": null
+        },
+        {
+          "rank": 9,
+          "artist": "Kelly Clarkson",
+          "title": "Underneath The Tree",
+          "cover_url": null
+        },
+        {
           "rank": 10,
-          "artist": "Ski Aggu & Ericson",
-          "title": "Verschwommen",
-          "cover_url": "https://coverartarchive.org/release/59c291b6-946b-42ac-8145-54b6542e40fe/45946392943-250.jpg",
-          "cover_source": "MusicBrainz / Cover Art Archive",
-          "cover_page_url": "https://musicbrainz.org/release-group/41486840-8cf4-4b01-bae9-37b8f3e3b2e8",
+          "artist": "Michael Bublé",
+          "title": "It's Beginning To Look A Lot Like Christmas",
+          "cover_url": null,
           "cover_checked_on": "2026-12-04"
         }
       ],
-      "generated_at": "2026-12-03T10:47:41.562Z",
-      "updated_at": "2026-12-03T10:47:41.766Z"
+      "generated_at": "2026-12-04T17:15:24.083Z",
+      "updated_at": "2026-12-04T17:15:24.759Z"
     },
     "historisch": {
       "chart_date": "1996-12-02",
@@ -184,8 +175,8 @@
           "cover_checked_on": "2026-12-04"
         }
       ],
-      "generated_at": "2026-12-03T10:47:41.562Z",
-      "updated_at": "2026-12-03T10:47:41.766Z"
+      "generated_at": "2026-12-04T17:15:24.083Z",
+      "updated_at": "2026-12-04T17:15:24.759Z"
     }
   }
 }
