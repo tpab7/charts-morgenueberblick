@@ -9,52 +9,82 @@
         {
           "rank": 1,
           "artist": "Wham!",
-          "title": "Last Christmas"
+          "title": "Last Christmas",
+          "cover_url": "https://coverartarchive.org/release/b615d60d-c88c-41d0-9e72-d9524dff486a/40704783636-250.jpg",
+          "cover_source": "MusicBrainz / Cover Art Archive",
+          "cover_page_url": "https://musicbrainz.org/release-group/5b24e859-1063-3e56-b91e-0c5f6a17354d",
+          "cover_checked_on": "2026-12-04"
         },
         {
           "rank": 2,
           "artist": "Mariah Carey",
-          "title": "All I Want For Christmas Is You"
+          "title": "All I Want For Christmas Is You",
+          "cover_url": "https://coverartarchive.org/release/46ce0cfd-c5df-49ed-94f7-6cbcb22193fe/40098146402-250.jpg",
+          "cover_source": "MusicBrainz / Cover Art Archive",
+          "cover_page_url": "https://musicbrainz.org/release-group/9e686e6e-ad1f-39c3-a8be-13b082f5eb7a",
+          "cover_checked_on": "2026-12-04"
         },
         {
           "rank": 3,
           "artist": "Justice feat. Tame Impala, SZA, King Gizzard & The Lizard Wizard",
-          "title": "Flower In A Hurricane"
+          "title": "Flower In A Hurricane",
+          "cover_url": "https://coverartarchive.org/release/1a37fb3d-abe6-4ebd-ac5f-0131cd6ed430/46454299580-250.jpg",
+          "cover_source": "MusicBrainz / Cover Art Archive",
+          "cover_page_url": "https://musicbrainz.org/release-group/ff346c66-de17-4a5e-b6df-100880ee0d35",
+          "cover_checked_on": "2026-12-04"
         },
         {
           "rank": 4,
           "artist": "Shakin' Stevens",
-          "title": "Merry Christmas Everyone"
+          "title": "Merry Christmas Everyone",
+          "cover_url": "https://coverartarchive.org/release/03d00ae9-af41-4177-abdf-d4e0dab879cc/13357124344-250.jpg",
+          "cover_source": "MusicBrainz / Cover Art Archive",
+          "cover_page_url": "https://musicbrainz.org/release-group/7a11366f-37d0-3ad1-8e5b-44550c4e9869",
+          "cover_checked_on": "2026-12-04"
         },
         {
           "rank": 5,
           "artist": "Tate McRae",
-          "title": "Housewife"
+          "title": "Housewife",
+          "cover_url": null
         },
         {
           "rank": 6,
           "artist": "Helene Fischer",
-          "title": "Was hast du mit mir gemacht"
+          "title": "Was hast du mit mir gemacht",
+          "cover_url": null,
+          "cover_checked_on": "2026-12-04"
         },
         {
           "rank": 7,
           "artist": "Brenda Lee",
-          "title": "Rockin' Around The Christmas Tree"
+          "title": "Rockin' Around The Christmas Tree",
+          "cover_url": null
         },
         {
           "rank": 8,
           "artist": "Sampagne",
-          "title": "365"
+          "title": "365",
+          "cover_url": null,
+          "cover_checked_on": "2026-12-04"
         },
         {
           "rank": 9,
           "artist": "Sia",
-          "title": "Snowman"
+          "title": "Snowman",
+          "cover_url": "https://coverartarchive.org/release/75a5faf8-d471-47de-8923-6b6d336a3bdb/18281286421-250.jpg",
+          "cover_source": "MusicBrainz / Cover Art Archive",
+          "cover_page_url": "https://musicbrainz.org/release-group/390940f4-67c7-44ef-894c-cc81fb1ddd5f",
+          "cover_checked_on": "2026-12-04"
         },
         {
           "rank": 10,
           "artist": "Ski Aggu & Ericson",
-          "title": "Verschwommen"
+          "title": "Verschwommen",
+          "cover_url": "https://coverartarchive.org/release/59c291b6-946b-42ac-8145-54b6542e40fe/45946392943-250.jpg",
+          "cover_source": "MusicBrainz / Cover Art Archive",
+          "cover_page_url": "https://musicbrainz.org/release-group/41486840-8cf4-4b01-bae9-37b8f3e3b2e8",
+          "cover_checked_on": "2026-12-04"
         }
       ],
       "generated_at": "2026-12-03T10:47:41.562Z",
@@ -67,52 +97,78 @@
         {
           "rank": 1,
           "artist": "Backstreet Boys",
-          "title": "Quit Playing Games (With My Heart)"
+          "title": "Quit Playing Games (With My Heart)",
+          "cover_url": null
         },
         {
           "rank": 2,
           "artist": "Dune",
-          "title": "Who Wants To Live Forever"
+          "title": "Who Wants To Live Forever",
+          "cover_url": null
         },
         {
           "rank": 3,
           "artist": "Tic Tac Toe",
-          "title": "Verpiss' Dich"
+          "title": "Verpiss' Dich",
+          "cover_url": "https://coverartarchive.org/release/46396e6c-d4d8-43d4-9938-bdd1cd7072ca/8100698344-250.jpg",
+          "cover_source": "MusicBrainz / Cover Art Archive",
+          "cover_page_url": "https://musicbrainz.org/release-group/9e4212be-df74-3595-82f5-6e72c65e0fae",
+          "cover_checked_on": "2026-12-04"
         },
         {
           "rank": 4,
           "artist": "Warren G feat. Adina Howard",
-          "title": "What's Love Got To Do With It"
+          "title": "What's Love Got To Do With It",
+          "cover_url": null
         },
         {
           "rank": 5,
           "artist": "Die Toten Hosen",
-          "title": "Zehn kleine Jägermeister"
+          "title": "Zehn kleine Jägermeister",
+          "cover_url": "https://coverartarchive.org/release/efebaceb-a68f-4522-a83a-d41f4338a633/3330283055-250.jpg",
+          "cover_source": "MusicBrainz / Cover Art Archive",
+          "cover_page_url": "https://musicbrainz.org/release-group/7f118854-ba2c-308c-82a1-9126886af16b",
+          "cover_checked_on": "2026-12-04"
         },
         {
           "rank": 6,
           "artist": "X-Perience",
-          "title": "A Neverending Dream"
+          "title": "A Neverending Dream",
+          "cover_url": "https://coverartarchive.org/release/bb5842d9-e53a-444b-8650-3533aaa5e6d2/22695046703-250.jpg",
+          "cover_source": "MusicBrainz / Cover Art Archive",
+          "cover_page_url": "https://musicbrainz.org/release-group/ec365e2b-bf2c-34ff-bc28-bc8c01a70f29",
+          "cover_checked_on": "2026-12-04"
         },
         {
           "rank": 7,
           "artist": "Ghetto People feat. L-Viz",
-          "title": "In The Ghetto"
+          "title": "In The Ghetto",
+          "cover_url": "https://coverartarchive.org/release/007084da-2cd9-4bc8-be28-59c7644c1d91/9605315615-250.jpg",
+          "cover_source": "MusicBrainz / Cover Art Archive",
+          "cover_page_url": "https://musicbrainz.org/release-group/6377cf64-8a71-3a85-9c91-f2f72f943667",
+          "cover_checked_on": "2026-12-04"
         },
         {
           "rank": 8,
           "artist": "Robert Miles feat. Maria Nayler",
-          "title": "One & One"
+          "title": "One & One",
+          "cover_url": "https://coverartarchive.org/release/27a682e2-5622-404a-8781-41a9492635fd/28182572495-250.jpg",
+          "cover_source": "MusicBrainz / Cover Art Archive",
+          "cover_page_url": "https://musicbrainz.org/release-group/3cd4b431-e4f5-31ef-ae39-482d460aa899",
+          "cover_checked_on": "2026-12-04"
         },
         {
           "rank": 9,
           "artist": "Boyzone",
-          "title": "Words"
+          "title": "Words",
+          "cover_url": null
         },
         {
           "rank": 10,
           "artist": "'N Sync",
-          "title": "I Want You Back"
+          "title": "I Want You Back",
+          "cover_url": null,
+          "cover_checked_on": "2026-12-04"
         }
       ],
       "generated_at": "2026-12-03T10:47:41.562Z",
