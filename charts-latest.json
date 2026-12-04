@@ -46,7 +46,10 @@
           "rank": 5,
           "artist": "Tate McRae",
           "title": "Housewife",
-          "cover_url": null
+          "cover_url": "https://coverartarchive.org/release/ad73a26b-3456-423a-87c7-4fc7bd1e30f9/46458084137-250.jpg",
+          "cover_source": "MusicBrainz / Cover Art Archive",
+          "cover_page_url": "https://musicbrainz.org/release-group/862d4546-64c2-421e-93da-20ce30973e1c",
+          "cover_checked_on": "2026-12-04"
         },
         {
           "rank": 6,
@@ -59,7 +62,8 @@
           "rank": 7,
           "artist": "Brenda Lee",
           "title": "Rockin' Around The Christmas Tree",
-          "cover_url": null
+          "cover_url": null,
+          "cover_checked_on": "2026-12-04"
         },
         {
           "rank": 8,
@@ -98,7 +102,10 @@
           "rank": 1,
           "artist": "Backstreet Boys",
           "title": "Quit Playing Games (With My Heart)",
-          "cover_url": null
+          "cover_url": "https://coverartarchive.org/release/8cb099b4-cfd9-4c54-96f8-1a1305cb6349/1828371675-250.jpg",
+          "cover_source": "MusicBrainz / Cover Art Archive",
+          "cover_page_url": "https://musicbrainz.org/release-group/865213d7-7120-3686-88b8-b552548e9942",
+          "cover_checked_on": "2026-12-04"
         },
         {
           "rank": 2,
@@ -119,7 +126,10 @@
           "rank": 4,
           "artist": "Warren G feat. Adina Howard",
           "title": "What's Love Got To Do With It",
-          "cover_url": null
+          "cover_url": "https://coverartarchive.org/release/124cab73-0500-41d7-b6ff-3c3a9a19863f/25794833730-250.jpg",
+          "cover_source": "MusicBrainz / Cover Art Archive",
+          "cover_page_url": "https://musicbrainz.org/release-group/ebf5e3a8-d375-3d3c-b77f-9be0a4261dbf",
+          "cover_checked_on": "2026-12-04"
         },
         {
           "rank": 5,
@@ -161,7 +171,10 @@
           "rank": 9,
           "artist": "Boyzone",
           "title": "Words",
-          "cover_url": null
+          "cover_url": "https://coverartarchive.org/release/1b01d449-d723-4b6c-8843-d18849086cd3/34875743185-250.jpg",
+          "cover_source": "MusicBrainz / Cover Art Archive",
+          "cover_page_url": "https://musicbrainz.org/release-group/eb65a05a-03b1-3185-a525-d08174d040ac",
+          "cover_checked_on": "2026-12-04"
         },
         {
           "rank": 10,
