@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T09:15:02.515Z",
+  "updated_at": "2026-12-09T09:15:02.855Z",
   "charts": {
     "aktuell": {
       "chart_date": "2026-12-04",
@@ -89,33 +89,15 @@
           "cover_checked_on": "2026-12-04"
         }
       ],
-      "generated_at": "2026-12-08T09:15:01.824Z",
-      "updated_at": "2026-12-08T09:15:02.515Z"
+      "generated_at": "2026-12-09T09:15:02.257Z",
+      "updated_at": "2026-12-09T09:15:02.855Z"
     },
     "historisch": {
-      "chart_date": "1996-12-02",
-      "source_url": "https://www.offiziellecharts.de/charts/single/for-date-849481200000",
+      "chart_date": "1996-12-09",
+      "source_url": "https://www.offiziellecharts.de/charts/single/for-date-850086000000",
       "top10": [
         {
           "rank": 1,
-          "artist": "Backstreet Boys",
-          "title": "Quit Playing Games (With My Heart)",
-          "cover_url": "https://coverartarchive.org/release/8cb099b4-cfd9-4c54-96f8-1a1305cb6349/1828371675-250.jpg",
-          "cover_source": "MusicBrainz / Cover Art Archive",
-          "cover_page_url": "https://musicbrainz.org/release-group/865213d7-7120-3686-88b8-b552548e9942",
-          "cover_checked_on": "2026-12-04"
-        },
-        {
-          "rank": 2,
-          "artist": "Dune",
-          "title": "Who Wants To Live Forever",
-          "cover_url": "https://coverartarchive.org/release/ac5f4e42-708c-482c-ad3d-022fb0c76fff/16042385536-250.jpg",
-          "cover_source": "MusicBrainz / Cover Art Archive",
-          "cover_page_url": "https://musicbrainz.org/release-group/98ee873b-1b56-3bf9-b918-f63d1221e258",
-          "cover_checked_on": "2026-12-07"
-        },
-        {
-          "rank": 3,
           "artist": "Tic Tac Toe",
           "title": "Verpiss' Dich",
           "cover_url": "https://coverartarchive.org/release/46396e6c-d4d8-43d4-9938-bdd1cd7072ca/8100698344-250.jpg",
@@ -124,43 +106,31 @@
           "cover_checked_on": "2026-12-04"
         },
         {
-          "rank": 4,
-          "artist": "Warren G feat. Adina Howard",
-          "title": "What's Love Got To Do With It",
-          "cover_url": "https://coverartarchive.org/release/124cab73-0500-41d7-b6ff-3c3a9a19863f/25794833730-250.jpg",
+          "rank": 2,
+          "artist": "Backstreet Boys",
+          "title": "Quit Playing Games (With My Heart)",
+          "cover_url": "https://coverartarchive.org/release/8cb099b4-cfd9-4c54-96f8-1a1305cb6349/1828371675-250.jpg",
           "cover_source": "MusicBrainz / Cover Art Archive",
-          "cover_page_url": "https://musicbrainz.org/release-group/ebf5e3a8-d375-3d3c-b77f-9be0a4261dbf",
+          "cover_page_url": "https://musicbrainz.org/release-group/865213d7-7120-3686-88b8-b552548e9942",
           "cover_checked_on": "2026-12-04"
+        },
+        {
+          "rank": 3,
+          "artist": "Dune",
+          "title": "Who Wants To Live Forever",
+          "cover_url": "https://coverartarchive.org/release/ac5f4e42-708c-482c-ad3d-022fb0c76fff/16042385536-250.jpg",
+          "cover_source": "MusicBrainz / Cover Art Archive",
+          "cover_page_url": "https://musicbrainz.org/release-group/98ee873b-1b56-3bf9-b918-f63d1221e258",
+          "cover_checked_on": "2026-12-07"
+        },
+        {
+          "rank": 4,
+          "artist": "Sarah Brightman & Andrea Bocelli",
+          "title": "Time To Say Goodbye (Con te partirò)",
+          "cover_url": null
         },
         {
           "rank": 5,
-          "artist": "Die Toten Hosen",
-          "title": "Zehn kleine Jägermeister",
-          "cover_url": "https://coverartarchive.org/release/efebaceb-a68f-4522-a83a-d41f4338a633/3330283055-250.jpg",
-          "cover_source": "MusicBrainz / Cover Art Archive",
-          "cover_page_url": "https://musicbrainz.org/release-group/7f118854-ba2c-308c-82a1-9126886af16b",
-          "cover_checked_on": "2026-12-04"
-        },
-        {
-          "rank": 6,
-          "artist": "X-Perience",
-          "title": "A Neverending Dream",
-          "cover_url": "https://coverartarchive.org/release/bb5842d9-e53a-444b-8650-3533aaa5e6d2/22695046703-250.jpg",
-          "cover_source": "MusicBrainz / Cover Art Archive",
-          "cover_page_url": "https://musicbrainz.org/release-group/ec365e2b-bf2c-34ff-bc28-bc8c01a70f29",
-          "cover_checked_on": "2026-12-04"
-        },
-        {
-          "rank": 7,
-          "artist": "Ghetto People feat. L-Viz",
-          "title": "In The Ghetto",
-          "cover_url": "https://coverartarchive.org/release/007084da-2cd9-4bc8-be28-59c7644c1d91/9605315615-250.jpg",
-          "cover_source": "MusicBrainz / Cover Art Archive",
-          "cover_page_url": "https://musicbrainz.org/release-group/6377cf64-8a71-3a85-9c91-f2f72f943667",
-          "cover_checked_on": "2026-12-04"
-        },
-        {
-          "rank": 8,
           "artist": "Robert Miles feat. Maria Nayler",
           "title": "One & One",
           "cover_url": "https://coverartarchive.org/release/27a682e2-5622-404a-8781-41a9492635fd/28182572495-250.jpg",
@@ -169,13 +139,37 @@
           "cover_checked_on": "2026-12-04"
         },
         {
-          "rank": 9,
-          "artist": "Boyzone",
-          "title": "Words",
-          "cover_url": "https://coverartarchive.org/release/1b01d449-d723-4b6c-8843-d18849086cd3/34875743185-250.jpg",
+          "rank": 6,
+          "artist": "Ghetto People feat. L-Viz",
+          "title": "In The Ghetto",
+          "cover_url": "https://coverartarchive.org/release/007084da-2cd9-4bc8-be28-59c7644c1d91/9605315615-250.jpg",
           "cover_source": "MusicBrainz / Cover Art Archive",
-          "cover_page_url": "https://musicbrainz.org/release-group/eb65a05a-03b1-3185-a525-d08174d040ac",
+          "cover_page_url": "https://musicbrainz.org/release-group/6377cf64-8a71-3a85-9c91-f2f72f943667",
           "cover_checked_on": "2026-12-04"
+        },
+        {
+          "rank": 7,
+          "artist": "Die Toten Hosen",
+          "title": "Zehn kleine Jägermeister",
+          "cover_url": "https://coverartarchive.org/release/efebaceb-a68f-4522-a83a-d41f4338a633/3330283055-250.jpg",
+          "cover_source": "MusicBrainz / Cover Art Archive",
+          "cover_page_url": "https://musicbrainz.org/release-group/7f118854-ba2c-308c-82a1-9126886af16b",
+          "cover_checked_on": "2026-12-04"
+        },
+        {
+          "rank": 8,
+          "artist": "Warren G feat. Adina Howard",
+          "title": "What's Love Got To Do With It",
+          "cover_url": "https://coverartarchive.org/release/124cab73-0500-41d7-b6ff-3c3a9a19863f/25794833730-250.jpg",
+          "cover_source": "MusicBrainz / Cover Art Archive",
+          "cover_page_url": "https://musicbrainz.org/release-group/ebf5e3a8-d375-3d3c-b77f-9be0a4261dbf",
+          "cover_checked_on": "2026-12-04"
+        },
+        {
+          "rank": 9,
+          "artist": "The Prodigy",
+          "title": "Breathe",
+          "cover_url": null
         },
         {
           "rank": 10,
@@ -185,8 +179,8 @@
           "cover_checked_on": "2026-12-04"
         }
       ],
-      "generated_at": "2026-12-08T09:15:01.824Z",
-      "updated_at": "2026-12-08T09:15:02.515Z"
+      "generated_at": "2026-12-09T09:15:02.257Z",
+      "updated_at": "2026-12-09T09:15:02.855Z"
     }
   }
 }
