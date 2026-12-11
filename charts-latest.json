@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T09:15:02.365Z",
+  "updated_at": "2026-12-11T17:15:17.666Z",
   "charts": {
     "aktuell": {
-      "chart_date": "2026-12-04",
-      "source_url": "https://www.offiziellecharts.de/charts/single/for-date-1796338800000",
+      "chart_date": "2026-12-11",
+      "source_url": "https://www.offiziellecharts.de/charts/single/for-date-1796943600000",
       "top10": [
         {
           "rank": 1,
@@ -17,20 +17,20 @@
         },
         {
           "rank": 2,
-          "artist": "Mariah Carey",
-          "title": "All I Want For Christmas Is You",
-          "cover_url": "https://coverartarchive.org/release/46ce0cfd-c5df-49ed-94f7-6cbcb22193fe/40098146402-250.jpg",
-          "cover_source": "MusicBrainz / Cover Art Archive",
-          "cover_page_url": "https://musicbrainz.org/release-group/9e686e6e-ad1f-39c3-a8be-13b082f5eb7a",
-          "cover_checked_on": "2026-12-04"
-        },
-        {
-          "rank": 3,
           "artist": "Shakin' Stevens",
           "title": "Merry Christmas Everyone",
           "cover_url": "https://coverartarchive.org/release/03d00ae9-af41-4177-abdf-d4e0dab879cc/13357124344-250.jpg",
           "cover_source": "MusicBrainz / Cover Art Archive",
           "cover_page_url": "https://musicbrainz.org/release-group/7a11366f-37d0-3ad1-8e5b-44550c4e9869",
+          "cover_checked_on": "2026-12-04"
+        },
+        {
+          "rank": 3,
+          "artist": "Mariah Carey",
+          "title": "All I Want For Christmas Is You",
+          "cover_url": "https://coverartarchive.org/release/46ce0cfd-c5df-49ed-94f7-6cbcb22193fe/40098146402-250.jpg",
+          "cover_source": "MusicBrainz / Cover Art Archive",
+          "cover_page_url": "https://musicbrainz.org/release-group/9e686e6e-ad1f-39c3-a8be-13b082f5eb7a",
           "cover_checked_on": "2026-12-04"
         },
         {
@@ -74,23 +74,20 @@
         },
         {
           "rank": 9,
-          "artist": "Kelly Clarkson",
-          "title": "Underneath The Tree",
-          "cover_url": "https://coverartarchive.org/release/911f7aa5-f800-48af-8d58-1ac7462311de/17978556955-250.jpg",
-          "cover_source": "MusicBrainz / Cover Art Archive",
-          "cover_page_url": "https://musicbrainz.org/release-group/19cca87d-eae1-4bd3-b27e-0820b7956cc5",
-          "cover_checked_on": "2026-12-05"
-        },
-        {
-          "rank": 10,
           "artist": "Michael Bublé",
           "title": "It's Beginning To Look A Lot Like Christmas",
           "cover_url": null,
           "cover_checked_on": "2026-12-04"
+        },
+        {
+          "rank": 10,
+          "artist": "Melanie Thornton",
+          "title": "Wonderful Dream (Holidays Are Coming)",
+          "cover_url": null
         }
       ],
-      "generated_at": "2026-12-10T09:15:01.721Z",
-      "updated_at": "2026-12-10T09:15:02.365Z"
+      "generated_at": "2026-12-11T17:15:16.777Z",
+      "updated_at": "2026-12-11T17:15:17.666Z"
     },
     "historisch": {
       "chart_date": "1996-12-09",
@@ -169,7 +166,10 @@
           "rank": 9,
           "artist": "The Prodigy",
           "title": "Breathe",
-          "cover_url": null
+          "cover_url": "https://coverartarchive.org/release/e626ab9f-d9f0-3c50-ac7f-9fc5b6487cdb/3085451091-250.jpg",
+          "cover_source": "MusicBrainz / Cover Art Archive",
+          "cover_page_url": "https://musicbrainz.org/release-group/dcccfd93-aa36-388c-a884-99547cb3b989",
+          "cover_checked_on": "2026-12-11"
         },
         {
           "rank": 10,
@@ -179,8 +179,8 @@
           "cover_checked_on": "2026-12-04"
         }
       ],
-      "generated_at": "2026-12-10T09:15:01.721Z",
-      "updated_at": "2026-12-10T09:15:02.365Z"
+      "generated_at": "2026-12-11T17:15:16.777Z",
+      "updated_at": "2026-12-11T17:15:17.666Z"
     }
   }
 }
