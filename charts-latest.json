@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T09:15:02.132Z",
+  "updated_at": "2026-12-17T09:15:03.005Z",
   "charts": {
     "aktuell": {
       "chart_date": "2026-12-11",
@@ -89,8 +89,8 @@
           "cover_checked_on": "2026-12-15"
         }
       ],
-      "generated_at": "2026-12-16T09:15:01.446Z",
-      "updated_at": "2026-12-16T09:15:02.132Z"
+      "generated_at": "2026-12-17T09:15:01.933Z",
+      "updated_at": "2026-12-17T09:15:03.005Z"
     },
     "historisch": {
       "chart_date": "1996-12-16",
@@ -152,7 +152,10 @@
           "rank": 7,
           "artist": "Toni Braxton",
           "title": "Un-Break My Heart",
-          "cover_url": null
+          "cover_url": "https://coverartarchive.org/release/e3d6b532-a66f-4724-b61f-3c2f2f5623f8/19429233966-250.jpg",
+          "cover_source": "MusicBrainz / Cover Art Archive",
+          "cover_page_url": "https://musicbrainz.org/release-group/18534f91-ba7b-3b08-9c9e-68238d690cb9",
+          "cover_checked_on": "2026-12-17"
         },
         {
           "rank": 8,
@@ -167,7 +170,10 @@
           "rank": 9,
           "artist": "Wolfgang Petry",
           "title": "Die längste Single der Welt",
-          "cover_url": null
+          "cover_url": "https://coverartarchive.org/release/6a8a333a-0acf-4940-beb7-43943b1002c0/21915674321-250.jpg",
+          "cover_source": "MusicBrainz / Cover Art Archive",
+          "cover_page_url": "https://musicbrainz.org/release-group/ac11e9a1-7b2d-401b-be34-1ed55229ff75",
+          "cover_checked_on": "2026-12-17"
         },
         {
           "rank": 10,
@@ -177,8 +183,8 @@
           "cover_checked_on": "2026-12-04"
         }
       ],
-      "generated_at": "2026-12-16T09:15:01.446Z",
-      "updated_at": "2026-12-16T09:15:02.132Z"
+      "generated_at": "2026-12-17T09:15:01.933Z",
+      "updated_at": "2026-12-17T09:15:03.005Z"
     }
   }
 }
