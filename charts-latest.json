@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T09:15:03.005Z",
+  "updated_at": "2026-12-18T17:15:22.727Z",
   "charts": {
     "aktuell": {
-      "chart_date": "2026-12-11",
-      "source_url": "https://www.offiziellecharts.de/charts/single/for-date-1796943600000",
+      "chart_date": "2026-12-18",
+      "source_url": "https://www.offiziellecharts.de/charts/single/for-date-1797548400000",
       "top10": [
         {
           "rank": 1,
@@ -74,7 +74,8 @@
           "rank": 9,
           "artist": "Michael Bublé",
           "title": "It's Beginning To Look A Lot Like Christmas",
-          "cover_url": null
+          "cover_url": null,
+          "cover_checked_on": "2026-12-18"
         },
         {
           "rank": 10,
@@ -86,8 +87,8 @@
           "cover_checked_on": "2026-12-15"
         }
       ],
-      "generated_at": "2026-12-17T09:15:01.933Z",
-      "updated_at": "2026-12-17T09:15:03.005Z"
+      "generated_at": "2026-12-18T17:15:22.182Z",
+      "updated_at": "2026-12-18T17:15:22.727Z"
     },
     "historisch": {
       "chart_date": "1996-12-16",
@@ -179,8 +180,8 @@
           "cover_url": null
         }
       ],
-      "generated_at": "2026-12-17T09:15:01.933Z",
-      "updated_at": "2026-12-17T09:15:03.005Z"
+      "generated_at": "2026-12-18T17:15:22.182Z",
+      "updated_at": "2026-12-18T17:15:22.727Z"
     }
   }
 }
