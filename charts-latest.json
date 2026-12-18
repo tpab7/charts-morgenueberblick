@@ -37,15 +37,13 @@
           "rank": 4,
           "artist": "Brenda Lee",
           "title": "Rockin' Around The Christmas Tree",
-          "cover_url": null,
-          "cover_checked_on": "2026-12-04"
+          "cover_url": null
         },
         {
           "rank": 5,
           "artist": "Sampagne",
           "title": "365",
-          "cover_url": null,
-          "cover_checked_on": "2026-12-04"
+          "cover_url": null
         },
         {
           "rank": 6,
@@ -76,8 +74,7 @@
           "rank": 9,
           "artist": "Michael Bublé",
           "title": "It's Beginning To Look A Lot Like Christmas",
-          "cover_url": null,
-          "cover_checked_on": "2026-12-04"
+          "cover_url": null
         },
         {
           "rank": 10,
@@ -179,8 +176,7 @@
           "rank": 10,
           "artist": "'N Sync",
           "title": "I Want You Back",
-          "cover_url": null,
-          "cover_checked_on": "2026-12-04"
+          "cover_url": null
         }
       ],
       "generated_at": "2026-12-17T09:15:01.933Z",
