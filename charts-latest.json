@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T09:15:02.198Z",
+  "updated_at": "2026-12-24T09:15:01.990Z",
   "charts": {
     "aktuell": {
       "chart_date": "2026-12-18",
@@ -89,8 +89,8 @@
           "cover_checked_on": "2026-12-15"
         }
       ],
-      "generated_at": "2026-12-23T09:15:01.631Z",
-      "updated_at": "2026-12-23T09:15:02.198Z"
+      "generated_at": "2026-12-24T09:15:01.502Z",
+      "updated_at": "2026-12-24T09:15:01.990Z"
     },
     "historisch": {
       "chart_date": "1996-12-23",
@@ -182,8 +182,8 @@
           "cover_checked_on": "2026-12-23"
         }
       ],
-      "generated_at": "2026-12-23T09:15:01.631Z",
-      "updated_at": "2026-12-23T09:15:02.198Z"
+      "generated_at": "2026-12-24T09:15:01.502Z",
+      "updated_at": "2026-12-24T09:15:01.990Z"
     }
   }
 }
