@@ -75,7 +75,10 @@
           "rank": 9,
           "artist": "Kelly Clarkson",
           "title": "Underneath The Tree",
-          "cover_url": null
+          "cover_url": "https://coverartarchive.org/release/911f7aa5-f800-48af-8d58-1ac7462311de/17978556955-250.jpg",
+          "cover_source": "MusicBrainz / Cover Art Archive",
+          "cover_page_url": "https://musicbrainz.org/release-group/19cca87d-eae1-4bd3-b27e-0820b7956cc5",
+          "cover_checked_on": "2027-01-01"
         },
         {
           "rank": 10,
